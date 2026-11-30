@@ -1,5 +1,3 @@
-![hero img](assets/hero-image.webp)
-
 # Hi I'm Toshi👋 
 
 [**PORTFOLIO**](https://toshihito-endo.com/work) **|** [**SHOWREEL**](https://vimeo.com/1130529096?share=copy&fl=sv&fe=ci) **|** [**INSTA**](https://www.instagram.com/toshihitoendo/) **|** [**MEDIUM**](https://medium.com/@toshihito.endo) **|** [**VIMEO**](https://vimeo.com/user125720059?fl=pp&fe=sh) <br />
