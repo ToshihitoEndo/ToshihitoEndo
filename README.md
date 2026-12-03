@@ -16,7 +16,7 @@ I'm a **digital designer** + **3d artist** + **developer** who creates little "w
 <br />
 
 🏆 **Awards & Recognition:**  
-- **[FWA Of The Day (Dec 2025)](https://legacy.thefwa.com/cases/kasane-urushi-keyboard)** – *Awarded for KASANÉ — Urushi Keyboard* (📃[Insights... KASANÉ — Urushi Keyboard](http://thefwa.com/article/insights-kasane-urushi-keyboard)) 
+- **[FWA Of The Day (Dec 2025)](https://legacy.thefwa.com/cases/kasane-urushi-keyboard)** – *Awarded for KASANÉ — Urushi Keyboard*  
 - **[FWA Of The Day (March 2025)](https://legacy.thefwa.com/cases/a-3d-game-like-portfolio)** – *Awarded for 3D Game-like Portfolio*  
 - **[CSSDA Website of the Day (March 2025)](https://www.cssdesignawards.com/sites/toshihito-endo-portfolio/47143/)** – *Awarded for 3D Game-like Portfolio*
 - **[Awwwards Honorable Mention (November 2025)](https://www.awwwards.com/sites/kasane-urushi-keyboard)** – *Awarded for KASANÉ — Urushi Keyboard*
