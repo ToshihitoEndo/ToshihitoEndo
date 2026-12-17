@@ -1,3 +1,5 @@
+![hero image](/assets/portfolio-website-banner-v2.png)
+
 # Hi I'm Toshihito👋 <br /> <br /> I'm a **digital designer** + **3d artist** + **developer** who creates little "wow" moments to make tiny sparks in people's minds through narrative web experiences that feel tangible — blending design, motion, and material sensitivity. 
 
 [**🎥 SHOWREEL**](https://vimeo.com/1130529096?share=copy&fl=sv&fe=ci) **|** [**📷 INSTAGRAM**](https://www.instagram.com/toshihitoendo/) <br />
