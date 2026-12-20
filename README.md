@@ -6,19 +6,19 @@
 
  <br />
 
-**🛠 My Skills & Tech Stack 💻** 
-
-[![My skills](https://skillicons.dev/icons?i=figma,webflow,blender,threejs,javascript)](https://skillicons.dev) <br />
-[![My skills](https://skillicons.dev/icons?i=react,nextjs,nodejs,cpp,arduino)](https://skillicons.dev)
-
-<br />
-
 🏆 **Awards & Recognition:**  
 - **[FWA Of The Day (Dec 2025)](https://legacy.thefwa.com/cases/kasane-urushi-keyboard)** – *Awarded for KASANÉ — Urushi Keyboard*  
 - **[FWA Of The Day (March 2025)](https://legacy.thefwa.com/cases/a-3d-game-like-portfolio)** – *Awarded for 3D Game-like Portfolio*  
 - **[CSSDA Website of the Day (March 2025)](https://www.cssdesignawards.com/sites/toshihito-endo-portfolio/47143/)** – *Awarded for 3D Game-like Portfolio*
 - **[Awwwards Honorable Mention (November 2025)](https://www.awwwards.com/sites/kasane-urushi-keyboard)** – *Awarded for KASANÉ — Urushi Keyboard*
 - **[Good Web Design - Product/Interior](https://good-web-design.com/webdesign/interior)** – *Features KASANÉ — Urushi Keyboard in their gallery*
+ 
+ <br />
+
+🛠 **Skills & Tech Stack** 
+
+[![My skills](https://skillicons.dev/icons?i=figma,webflow,blender,threejs,javascript)](https://skillicons.dev) <br />
+[![My skills](https://skillicons.dev/icons?i=react,nextjs,nodejs,cpp,arduino)](https://skillicons.dev)
 
 <br />
 
