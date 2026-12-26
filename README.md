@@ -2,7 +2,7 @@
 
 # Hi I'm Toshihito👋 <br /> <br /> I'm a **Digital Designer** + **3D Artist** + **Developer** who creates little "wow" moments to make tiny sparks in people's minds through narrative web experiences that feel tangible — blending design, motion, and material sensitivity. 
 
-[**🎥 SHOWREEL**](https://vimeo.com/1130529096?share=copy&fl=sv&fe=ci) **|** [**📷 INSTAGRAM**](https://www.instagram.com/toshihitoendo/) <br />
+[**📷 INSTAGRAM**](https://www.instagram.com/toshihitoendo/) **|** [**🌐 WEBSITE**](https://toshihito-endo.com/work)  **|** [**🎥 SHOWREEL**](https://vimeo.com/1130529096?share=copy&fl=sv&fe=ci) <br />
 
  <br />
 
